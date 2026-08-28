@@ -1,0 +1,27 @@
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Runtime data (logs, biometric face DB, captured photos) - never commit
+data/crash.log
+data/logs/
+data/unknown_faces/
+data/faces_db.pkl
+data/permissions.pkl
+
+# Build artifacts
+credential_provider/build/
+credential_provider/*.dll
+credential_provider/*.obj
+credential_provider/*.pdb
+credential_provider/*.lib
+credential_provider/*.exp
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+opencv-python
+insightface
+onnxruntime-directml
+numpy
+PyQt6
+plyer
+pywin32
+Pillow
+psutil
+pyserial
